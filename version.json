@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "url": "https://github.com/JonatasRusso/baikidle-updates/releases/latest/download/baikidle-extension.zip",
-  "notes": "Sons por raridade, gaveta de opcoes, abrir glooth bag automatico, aviso de update"
+  "notes": "Party auto-retorno a hunt, ignorar por raridade, auto-mover supplies, opcoes em gavetas"
 }
